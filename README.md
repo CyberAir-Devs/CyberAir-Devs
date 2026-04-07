@@ -19,7 +19,7 @@
 
 ## ⚙️ Tech Stack
 <p align="center">
-  <img src="https://skillicons.dev/icons?i=js,python,java,html,css,nodejs,mongodb,linux,git" />
+  <img src="https://skillicons.dev/icons?i=js,html,css,nodejs" />
 </p>
 
 ---
